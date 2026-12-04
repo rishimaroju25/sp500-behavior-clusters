@@ -1,0 +1,58 @@
+{
+ "n": 493,
+ "p": 11,
+ "pca_var": [
+  0.43,
+  0.164,
+  0.107,
+  0.084
+ ],
+ "loadings": {
+  "PC1": {
+   "ann_return": 0.17,
+   "ann_volatility": 0.45,
+   "beta": 0.4,
+   "market_corr": 0.23,
+   "idio_volatility": 0.42,
+   "max_drawdown": -0.33,
+   "downside_dev": 0.44,
+   "skewness": 0.08,
+   "kurtosis": 0.13,
+   "up_minus_down_beta": -0.07,
+   "log_dollar_volume": 0.2
+  },
+  "PC2": {
+   "ann_return": 0.46,
+   "ann_volatility": -0.06,
+   "beta": 0.25,
+   "market_corr": 0.38,
+   "idio_volatility": -0.17,
+   "max_drawdown": 0.38,
+   "downside_dev": -0.17,
+   "skewness": 0.47,
+   "kurtosis": -0.31,
+   "up_minus_down_beta": 0.08,
+   "log_dollar_volume": 0.22
+  }
+ },
+ "silhouette": {
+  "2": 0.308,
+  "3": 0.215,
+  "4": 0.201,
+  "5": 0.198,
+  "6": 0.176,
+  "7": 0.181,
+  "8": 0.18,
+  "9": 0.186,
+  "10": 0.186,
+  "11": 0.189,
+  "12": 0.19
+ },
+ "k_best": 2,
+ "ari_kmeans_best": 0.03567826643760615,
+ "ari_kmeans11": 0.09635466461009864,
+ "ari_ward11": 0.08803166369995932,
+ "ari_kmeans11_vs_ward11": 0.4528732629804495,
+ "ari_null_95": 0.006224044182646509,
+ "ari_spectral_comove": 0.27032846427612844
+}

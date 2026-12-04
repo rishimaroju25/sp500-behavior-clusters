@@ -1,0 +1,12 @@
+sector,features_kmeans11,comovement_spectral11
+communication_services,0.21,0.26
+consumer_discretionary,0.23,0.57
+consumer_staples,0.53,0.85
+energy,0.81,0.81
+financials,0.34,0.41
+health_care,0.2,0.66
+industrials,0.44,0.46
+information_technology,0.35,0.54
+materials,0.36,0.4
+real_estate,0.47,0.7
+utilities,0.74,0.87
